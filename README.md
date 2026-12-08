@@ -163,3 +163,5 @@ Contributions are welcome. Open an [issue](https://github.com/ppkantorski/Status
 ## License
 
 This project is licensed and distributed under [GPLv2](LICENSE).
+
+Copyright © 2026 ppkantorski
