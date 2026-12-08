@@ -50,7 +50,7 @@ The **Other** pages hold **Battery/Charger** (capacity, age, temperature, voltag
 - Its own theme, wallpaper (still `.rgba` or animated `.uaw`) and translations in `/config/status-monitor/`, separate from Ultrahand's
 
 ### Data Sources
-- or **[sys-clk-hoc](https://github.com/ppkantorski/Horizon-OC/releases/latest), or **[hoc-clk](https://github.com/Horizon-OC/Horizon-OC/releases/latest), or **[sys-clk](https://github.com/retronx-team/sys-clk)**:** real clocks, RAM load and the power mode
+- **[sys-clk-hoc](https://github.com/ppkantorski/Horizon-OC/releases/latest)**, **[hoc-clk](https://github.com/Horizon-OC/Horizon-OC/releases/latest)**, or **[sys-clk](https://github.com/retronx-team/sys-clk)**:** real clocks, RAM load and the power mode
 - **[SaltyNX](https://github.com/masagrator/SaltyNX/releases):** FPS, PFPS, resolutions and read speed, and the FPS Graph, FPS Counter and Game Resolutions modes. Its version is shown in the main menu while it runs
 - Everything else (CPU and GPU load, RAM use, temperatures, battery, fan, SD bus) is read directly, with nothing else needed
 
