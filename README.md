@@ -62,7 +62,7 @@ The **Other** pages hold **Battery/Charger** (capacity, age, temperature, voltag
 
 1. Install [Ultrahand Overlay](https://github.com/ppkantorski/Ultrahand-Overlay/releases/latest) by extracting its `sdout.zip` to the root of your SD card.
 2. Download `Status-Monitor-Overlay.ovl` from the [latest release](https://github.com/ppkantorski/Status-Monitor-Overlay/releases/latest) and put it in `/switch/.overlays/`.
-3. Optional: install [SaltyNX](https://github.com/masagrator/SaltyNX/releases) for FPS and resolutions, and [sys-clk](https://github.com/retronx-team/sys-clk/releases/latest) or [sys-clk-hoc](https://github.com/ppkantorski/Horizon-OC/releases/latest) for real clocks and RAM load.
+3. Optional: install [SaltyNX](https://github.com/masagrator/SaltyNX/releases) for FPS and resolutions, and [sys-clk-hoc](https://github.com/ppkantorski/Horizon-OC/releases/latest), [hoc-clk](https://github.com/Horizon-OC/Horizon-OC/releases/latest), or [sys-clk](https://github.com/retronx-team/sys-clk/releases/latest) for real clocks and RAM load.
 4. Reboot, then open Status Monitor from Ultrahand.
 
 Settings are saved to `/config/status-monitor/config.ini` as you change them in the Configurator, so no file is needed to start.
