@@ -8,7 +8,7 @@
 [![GitHub issues](https://img.shields.io/github/issues/ppkantorski/Status-Monitor-Overlay?color=222222)](https://github.com/ppkantorski/Status-Monitor-Overlay/issues)
 [![GitHub stars](https://img.shields.io/github/stars/ppkantorski/Status-Monitor-Overlay)](https://github.com/ppkantorski/Status-Monitor-Overlay/stargazers)
 
-**Status Monitor** shows your Switch's hardware in real time, on top of any game: CPU, GPU and RAM clocks and load, temperatures, battery and power, FPS and resolution. It's an expanded fork of [masagrator's Status Monitor](https://github.com/masagrator/Status-Monitor-Overlay), rebuilt on [libultrahand](https://github.com/ppkantorski/libultrahand) and opened from [Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay).
+**Status Monitor** shows your Switch's hardware in real time, on top of any game: CPU, GPU and RAM clocks and load, temperatures, battery and power, FPS and resolution. It's an expanded fork of @masagrator's [Status Monitor](https://github.com/masagrator/Status-Monitor-Overlay), rebuilt on [libultrahand](https://github.com/ppkantorski/libultrahand) and opened from [Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay).
 
 ---
 
