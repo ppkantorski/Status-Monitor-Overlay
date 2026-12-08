@@ -30,7 +30,7 @@ The **Other** pages hold **Battery/Charger** (capacity, age, temperature, voltag
 ### Full Mode
 - **Game:** the resolution in the title (or only the primary one), then FPS, PFPS and read speed
 - **CPU / GPU / RAM:** the real clock in the title, then the target clock and the difference between them. Per-core load bars, GPU load, RAM load split into its CPU and GPU parts, and the RAM table (Total, Application, Applet, System, System Unsafe)
-- **SD Card:** the bus mode and clock (`SDR104`, `DDR200`...), read live, and the used / total space. Every [emummc-overclocking](https://github.com/dominatorul/emummc-overclocking) build is named (`DDR250`, `DDR200`, `DDR166`, `SDR250`, `SDR204`, `SDR166`, `SDR142`)
+- **SD Card:** the bus mode and clock (`SDR104`, `DDR200`...), read live, and the used / total space.
 - **Board:** the power mode sys-clk uses (`Handheld`, `Docked`, `Charging`...), the power flow, battery and fan
 - **Temperatures:** CPU, GPU, RAM, SOC, PCB and Skin, with `Cold`, `Cool`, `Warm` or `Hot` in the title, colored as the hottest reading. On OLED units the PCB is left out of that while the battery charges (`↑`) and while it cools down after (`↓`), since its sensor sits by the charging circuit
 - **Elements:** turn sections on or off and reorder them. `Auto-Hide Game` leaves out Game while no game runs
