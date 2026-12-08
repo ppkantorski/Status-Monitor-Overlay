@@ -165,4 +165,5 @@ Contributions are welcome. Open an [issue](https://github.com/ppkantorski/Status
 This project is licensed and distributed under [GPLv2](LICENSE).
 
 Copyright © 2020-2026 massagrator
+
 Copyright © 2023-2026 ppkantorski
